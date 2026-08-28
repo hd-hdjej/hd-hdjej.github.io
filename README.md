@@ -19,14 +19,12 @@
 
 ## 📂 项目目录
 ```
-
 dati‑front
 ├── css                 // 样式文件
 ├── js                  //vue 逻辑、axios 请求、工具脚本
 ├── app.html
 ├── index.html          // 入口页面
 └── 静态资源图片
-
 ```
 
 ## 🚀 快速运行
